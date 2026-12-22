@@ -1,4 +1,0 @@
-interface:
-  display_name: "ProBoost"
-  short_description: "连接 ProBoost 店铺 MCP，查看已授权的 TikTok Shop 店铺并引导绑定"
-  default_prompt: "使用 $proboost 接入 ProBoost 店铺 MCP，帮我查看已授权的店铺。"
